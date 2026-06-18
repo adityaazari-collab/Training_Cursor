@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Aditya Azari</title>
+    <link rel="stylesheet" href="Assets/styles.css">
+</head>
+<body>
+    <header>
+        <nav aria-label="Navigasi utama">
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <img src="Assets/profile.jpg" alt="Foto profil Aditya Azari" width="160" height="160">
+            <h1>Aditya Azari</h1>
+            <p>Junior Developer &amp; lifelong learner — membangun solusi digital yang rapi dan berguna.</p>
+            <div>
+                <a href="#projects">Lihat Project</a>
+                <a href="#contact">Hubungi Saya</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>Tentang Saya</h2>
+            <p>
+                Saya adalah developer yang tertarik pada pengembangan web dan otomasi proses bisnis.
+                Perjalanan saya dimulai dari rasa penasaran bagaimana aplikasi bekerja di balik layar,
+                dan berkembang menjadi kebiasaan belajar teknologi baru setiap hari.
+            </p>
+            <p>
+                Saat ini saya fokus membangun antarmuka yang mudah dipakai, menulis kode yang mudah
+                dibaca, dan berkolaborasi dengan tim untuk menyelesaikan masalah nyata. Saya percaya
+                bahwa kode yang baik adalah kode yang membantu orang lain bekerja lebih efisien.
+            </p>
+            <p>
+                Di luar coding, saya senang mendokumentasikan pembelajaran dan berbagi pengetahuan
+                dengan rekan tim. Portfolio ini adalah ruang saya menampilkan skill, project, dan
+                cara terbaik untuk menghubungi saya.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5 &amp; Semantic Markup</li>
+                <li>CSS3 &amp; Responsive Layout</li>
+                <li>JavaScript (Vanilla)</li>
+                <li>Git &amp; GitHub</li>
+                <li>SQL &amp; Database Basics</li>
+                <li>Problem Solving &amp; Debugging</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <article>
+                <h3>Portfolio Personal</h3>
+                <p>
+                    Website portfolio satu halaman dibangun dengan HTML, CSS, dan JavaScript vanilla.
+                    Menampilkan profil, skill, project, dan form kontak yang fungsional.
+                </p>
+                <ul>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                </ul>
+                <a href="https://github.com/username/portfolio" target="_blank" rel="noopener noreferrer">Lihat Repo</a>
+            </article>
+
+            <article>
+                <h3>DevNotes Dashboard</h3>
+                <p>
+                    Aplikasi catatan developer dengan fitur CRUD, filter, dan penyimpanan data.
+                    Dibangun sebagai latihan full-stack dengan fokus pada alur kerja modern.
+                </p>
+                <ul>
+                    <li>Laravel</li>
+                    <li>Supabase</li>
+                    <li>REST API</li>
+                </ul>
+                <a href="https://github.com/username/devnotes" target="_blank" rel="noopener noreferrer">Lihat Repo</a>
+            </article>
+
+            <article>
+                <h3>SQL Exploration Report</h3>
+                <p>
+                    Kumpulan query dan analisis data untuk eksplorasi database. Mencakup operasi
+                    CRUD, agregasi, dan dokumentasi temuan dalam format yang mudah dibaca tim.
+                </p>
+                <ul>
+                    <li>SQL</li>
+                    <li>PostgreSQL</li>
+                    <li>Data Analysis</li>
+                </ul>
+                <a href="https://github.com/username/sql-report" target="_blank" rel="noopener noreferrer">Lihat Repo</a>
+            </article>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form id="contact-form" action="#" method="post">
+                <div>
+                    <label for="name">Nama</label>
+                    <input type="text" id="name" name="name" required autocomplete="name">
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required autocomplete="email">
+                </div>
+                <div>
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit">Kirim</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Aditya Azari. All rights reserved.</p>
+        <p>
+            <a href="https://github.com/username" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://linkedin.com/in/username" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+    </footer>
+
+    <script src="Assets/app.js"></script>
+</body>
+</html>
